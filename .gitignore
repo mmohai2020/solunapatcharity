@@ -1,0 +1,5 @@
+# Large media files — host on YouTube/Vimeo instead
+video/
+
+# Claude memory
+.claude/
