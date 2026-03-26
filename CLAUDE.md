@@ -18,6 +18,29 @@ External CDN dependencies (no local copies):
 - Google Fonts: Inter + Playfair Display
 - Font Awesome 6.0.0 for icons
 
+## Deployment
+
+- **Hosting:** Netlify — auto-deploys from GitHub on every push to `master`
+- **Repo:** https://github.com/mmohai2020/solunapatcharity.git
+- **Local preview:** `cd D:/SolunaPatCharity && python -m http.server 3000` then open http://localhost:3000
+- **Deploy workflow:** Edit files → `git add` → `git commit` → `git push` → Netlify deploys automatically
+
+## Services & Credentials
+
+- **Formspree ID:** `mqegkqor` — used for contact, donation interest, newsletter, and volunteer forms
+- **Facebook:** https://www.facebook.com/tmiojueh
+- **WhatsApp / Phone:** +44 7535 117340
+- **YouTube video:** https://youtu.be/WRUWZiMv230
+- **Email:** info@solunapatcharity.org
+
+## Pending Items
+
+1. Replace `YOUR_PAYPAL_BUTTON_ID` in index.html with real PayPal hosted button ID
+2. Update Team section placeholder names/photos/bios (search `TODO: Replace avatar placeholders`)
+3. Add real Twitter, Instagram, LinkedIn URLs (currently link to `#`)
+4. Update fundraising amounts as goal progresses (search `TODO: Update raised/goal`)
+5. Submit `sitemap.xml` to Google Search Console once domain is live
+
 ## Key Notes
 
 - The logo `<img src="soluna.jpg">` in the navbar references the root, but the file lives at `logo/soluna.jpg`. This path mismatch means the logo does not display unless the HTML path is corrected or the file is moved.
